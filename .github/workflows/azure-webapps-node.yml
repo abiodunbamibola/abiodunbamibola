@@ -55,6 +55,7 @@ jobs:
         path: .
 
   deploy:
+    if: github.ref == 'refs/heads/main'
     permissions:
       contents: none
     runs-on: ubuntu-latest
